@@ -1,0 +1,16 @@
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\bin\Debug\net10.0-windows\TicTacToeSimulator.exe
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\bin\Debug\net10.0-windows\TicTacToeSimulator.deps.json
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\bin\Debug\net10.0-windows\TicTacToeSimulator.runtimeconfig.json
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\bin\Debug\net10.0-windows\TicTacToeSimulator.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\bin\Debug\net10.0-windows\TicTacToeSimulator.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.Form1.resources
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.csproj.GenerateResource.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.AssemblyInfoInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.AssemblyInfo.cs
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.csproj.CoreCompileInputs.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\refint\TicTacToeSimulator.dll
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.pdb
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\TicTacToeSimulator.genruntimeconfig.cache
+C:\Users\trish\OneDrive\Desktop\CTI 110\CSC130\Module 4\TicTacToeSimulator\TicTacToeSimulator\obj\Debug\net10.0-windows\ref\TicTacToeSimulator.dll
